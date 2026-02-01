@@ -22,7 +22,7 @@ stage-based interview flow, objective evaluation, and readiness scoring.
 4. Final interview readiness report is generated
 
 ## Demo Video
-(Add your demo video link here)
+https://drive.google.com/file/d/1RxEGxC-ifeBJbhlXHkl32y3tkLFaHxW0/view?usp=drive_link
 
 ## Run Locally
 ```bash
